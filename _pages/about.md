@@ -33,6 +33,6 @@ Angqi Li is a Ph.D. student in Computational Mathematics, Science, and Engineeri
 
 His research focuses on neuroscience and medical imaging, including EEG data analysis and MRI undersampling techniques. Angqi has presented at major conferences such as ICASSP, Neuroscience, and NeurIPS, with publications advancing meditation studies and computational imaging.
 
-Previously, he worked as a Laboratory Assistant at Shanghai Jiaotong University, contributing to non-toxic tissue transparency methods. Since 2024, he has co-hosted the DUNES Webinar Series, fostering discussions on meditation, neuroscience, and machine learning.
+Since 2024, he has co-hosted the DUNES Webinar Series, fostering discussions on meditation, neuroscience, and machine learning.
 
 Angqi's expertise includes Python, C++, Matlab, EEG analysis, and medical image processing, applying his skills to innovate in his fields of interest.
