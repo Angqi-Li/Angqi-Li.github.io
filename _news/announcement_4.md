@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-New Publication Announcement: L-FAME: Longitudinal Focused Attention Meditation EEG Dataset and Benchmark: [link](https://arxiv.org/abs/2605.22893)
+New Publication Announcement: L-FAME: Longitudinal Focused Attention Meditation EEG Dataset and Benchmark: [Paper](https://arxiv.org/abs/2605.22893) | [Hugging Face Dataset](https://huggingface.co/datasets/L-FAME-Dataset-Benchmark/L-FAME)
